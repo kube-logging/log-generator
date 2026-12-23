@@ -7,7 +7,7 @@ require (
 	github.com/cenkalti/backoff/v4 v4.3.0
 	github.com/dhoomakethu/stress v0.0.0-20230620054616-291ff04e1c89
 	github.com/gin-gonic/gin v1.12.0
-	github.com/go-viper/encoding/ini v0.1.1
+	github.com/go-viper/encoding/ini v0.2.0
 	github.com/lthibault/jitterbug v2.0.0+incompatible
 	github.com/mroth/weightedrand v1.0.0
 	github.com/prometheus/client_golang v1.25.0
@@ -66,5 +66,5 @@ require (
 	golang.org/x/sys v0.48.0 // indirect
 	golang.org/x/text v0.42.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
-	gopkg.in/ini.v1 v1.67.0 // indirect
+	gopkg.in/ini.v1 v1.68.0 // indirect
 )
